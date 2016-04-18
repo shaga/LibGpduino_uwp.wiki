@@ -47,3 +47,7 @@ Windowsにペアリング済みのkonashiの中で、アドバタイジング中
 1. ``string MacAddress``
 
    :区切りの16進12桁のMACアドレス。
+
+### ``event EventHandler FinishedScan``
+
+``KonashiScanner.StopScan`` が呼ばれてスキャンが正しく停止されたタイミングで呼ばれます。
