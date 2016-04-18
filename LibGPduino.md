@@ -6,7 +6,7 @@
 
 UWPで、BluetoothLEを利用するにあたって、 ``Package.appxmanifest`` ファイルの ``Capabilities`` 要素に以下の内容を追加する必要があります。
 
-｀｀｀
+```
 <DeviceCapability Name="bluetooth.genericAttributeProfile">
   <Device Id="any">
     <Function Type="serviceId:229bff00-03fb-40da-98a7-b0def65c2d4b" />
